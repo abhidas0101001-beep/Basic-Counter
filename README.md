@@ -16,7 +16,7 @@ A simple, interactive Counter Application built rapidly as part of the **#100Day
 
 - **Frontend**: React.js (JavaScript / JSX)
 - **State Management**: React Hooks (`useState`)
-- **Styling**: CSS3
+- **Styling**: tailwind css
 
 ## 📦 Installation & Setup
 
